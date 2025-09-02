@@ -5,5 +5,46 @@ terraform.tfstate
 secrets.tfvars
 _build/
 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.cache/
+.pytest_cache/
+
+# Claude Code
+.claude/*
+
+# Package managers
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
 # Mac OS
 .DS_Store
